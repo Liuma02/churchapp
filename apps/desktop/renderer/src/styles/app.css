@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+@import './fonts.css';
+@import './graphics.css';
+
+/* Graphite surfaces, one warm accent for selection, and red reserved for what is live. */
+:root, [data-appearance='charcoal'] {
+  color-scheme: dark;
+  --chrome: #131416; --app: #17181a; --panel: #1c1e20; --raised: #25272a; --hover: #2b2e32;
+  --line: #2c2f33; --line-strong: #3b3f45;
+  --ink: #dcdee1; --ink-soft: #a7abb1; --ink-faint: #858a92;
+  --accent: #cfa662; --accent-ink: #1b1609; --accent-wash: #322a1b;
+  --live: #e0564a; --live-wash: #3a1f1d; --good: #6fae83;
+}
+[data-appearance='midnight'] {
+  color-scheme: dark;
+  --chrome: #060607; --app: #0a0a0b; --panel: #101112; --raised: #1a1b1d; --hover: #212326;
+  --line: #212326; --line-strong: #34373c;
+  --ink: #d6d8db; --ink-soft: #9a9ea5; --ink-faint: #7d828a;
+  --accent: #cfa662; --accent-ink: #1b1609; --accent-wash: #2a2214;
+  --live: #e0564a; --live-wash: #341b19; --good: #6fae83;
+}
+[data-appearance='light'] {
+  color-scheme: light;
+  --chrome: #d9dbde; --app: #e9eaec; --panel: #f4f5f6; --raised: #ffffff; --hover: #e2e4e7;
+  --line: #cfd2d6; --line-strong: #b0b4ba;
+  --ink: #1d1f22; --ink-soft: #4a4e55; --ink-faint: #656a72;
+  --accent: #80591a; --accent-ink: #ffffff; --accent-wash: #efe2c9;
+  --live: #b93025; --live-wash: #f6d9d6; --good: #2f7046;
+}
+
+@theme inline {
+  --font-sans: 'Inter Variable', 'Segoe UI', sans-serif;
+  --font-reader: 'Source Serif 4 Variable', Georgia, serif;
+  --color-chrome: var(--chrome); --color-app: var(--app); --color-panel: var(--panel); --color-raised: var(--raised); --color-hover: var(--hover);
+  --color-line: var(--line); --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink); --color-ink-soft: var(--ink-soft); --color-ink-faint: var(--ink-faint);
+  --color-accent: var(--accent); --color-accent-ink: var(--accent-ink); --color-accent-wash: var(--accent-wash);
+  --color-live: var(--live); --color-live-wash: var(--live-wash); --color-good: var(--good);
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { overflow: hidden; background: var(--app); color: var(--ink); font-family: var(--font-sans); font-size: 13px; line-height: 1.45; user-select: none; -webkit-font-smoothing: antialiased; }
+  button, select { cursor: default; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: -1px; }
+  ::selection { background: var(--accent); color: var(--accent-ink); }
+  ::-webkit-scrollbar { width: 11px; height: 11px; }
+  ::-webkit-scrollbar-thumb { background: var(--line-strong); border: 3px solid transparent; background-clip: padding-box; border-radius: 6px; }
+  ::-webkit-scrollbar-thumb:hover { background-color: var(--ink-faint); }
+  ::-webkit-scrollbar-corner { background: transparent; }
+}
+
+@layer components {
+  .field { height: 28px; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--app); color: var(--ink); padding: 0 8px; }
+  .field::placeholder { color: var(--ink-faint); }
+  .field:focus { outline: none; border-color: var(--accent); }
+  select.field { padding-right: 4px; }
+  select.field option { background: var(--raised); color: var(--ink); }
+  .heading { font-size: 12px; font-weight: 600; color: var(--ink-soft); }
+  .drag { -webkit-app-region: drag; }
+  .no-drag { -webkit-app-region: no-drag; }
+}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

@@ -1,0 +1,36 @@
+{
+  "name": "production-studio",
+  "version": "0.3.6",
+  "private": true,
+  "type": "module",
+  "description": "Local-only church production software for Windows 11",
+  "packageManager": "pnpm@12.30.1",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "corepack pnpm --filter @studio/desktop dev",
+    "build": "corepack pnpm --filter @studio/desktop build",
+    "start": "corepack pnpm --filter @studio/desktop start",
+    "rebuild:native": "corepack pnpm --filter @studio/desktop rebuild:native",
+    "verify:native": "node scripts/run-electron-node.mjs scripts/verify-native.cjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node scripts/run-electron-node.mjs node_modules/vitest/vitest.mjs run",
+    "test:unit": "node scripts/run-electron-node.mjs node_modules/vitest/vitest.mjs run tests/unit",
+    "test:integration": "node scripts/run-electron-node.mjs node_modules/vitest/vitest.mjs run tests/integration",
+    "test:e2e": "corepack pnpm build && playwright test --trace off",
+    "kjv:build": "node scripts/build-kjv-dataset.mjs",
+    "kjv:import": "node scripts/run-ts.mjs scripts/import-kjv.ts",
+    "benchmark": "node scripts/run-ts.mjs scripts/benchmark.ts",
+    "package:dir": "corepack pnpm --filter @studio/desktop package:dir",
+    "package:win": "corepack pnpm --filter @studio/desktop package:win"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/better-sqlite3": "^7.6.13",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "5.1.2"
+  }
+}

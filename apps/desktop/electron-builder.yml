@@ -1,0 +1,32 @@
+appId: studio.production.desktop
+productName: Production Studio
+directories:
+  output: ../../release
+files:
+  - out/**
+  - package.json
+  - '!**/node_modules/koffi/{doc,lib,vendor}/**'
+  - '!**/node_modules/better-sqlite3/{deps,src,docs,benchmark,test}/**'
+  - '!**/node_modules/better-sqlite3/build/{deps,obj,Release/obj}/**'
+asarUnpack:
+  - '**/*.node'
+extraResources:
+  - from: ../../resources
+    to: resources
+    filter: ['bible/kjv.json', 'bible/LICENCE.txt', 'themes/*.json', 'fonts/*', 'phone/*', 'people/*']
+  - from: ../../node_modules/@mediapipe/tasks-vision
+    to: resources/people
+    filter: [LICENSE]
+  - from: ../../node_modules/@mediapipe/tasks-vision/wasm
+    to: resources/people
+    filter: [vision_wasm_module_internal.wasm]
+electronLanguages: [en-US, en-GB]
+npmRebuild: true
+win:
+  icon: ../../resources/icons/icon.png
+  target: nsis
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: false

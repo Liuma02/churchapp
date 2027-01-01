@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#0C0D0E" android:keepScreenOn="true">
+    <androidx.camera.view.PreviewView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="match_parent" />
+
+    <!-- Kept clear of the notch and the system bars. -->
+    <FrameLayout android:id="@+id/overlay" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="12dp">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="36dp" android:background="@drawable/pill" android:gravity="center_vertical" android:orientation="horizontal" android:paddingHorizontal="13dp">
+                <View android:id="@+id/light" android:layout_width="10dp" android:layout_height="10dp" android:layout_marginEnd="9dp" android:background="@drawable/light" android:backgroundTint="#858A92" />
+                <TextView android:id="@+id/status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" android:ellipsize="end" android:maxWidth="250dp" android:maxLines="1" android:textColor="#ECEEF0" android:textSize="16sp" />
+                <Chronometer android:id="@+id/clock" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="9dp" android:textColor="#B6BAC0" android:textSize="16sp" android:visibility="gone" />
+            </LinearLayout>
+            <TextView android:id="@+id/note" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:accessibilityLiveRegion="polite" android:background="@drawable/pill" android:maxWidth="420dp" android:paddingHorizontal="13dp" android:paddingVertical="8dp" android:textColor="#F3C1BB" android:textSize="15sp" android:visibility="gone" />
+        </LinearLayout>
+
+        <ScrollView android:id="@+id/setup" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="@drawable/panel">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityHeading="true" android:fontFamily="sans-serif-medium" android:text="@string/title" android:textColor="#ECEEF0" android:textSize="24sp" />
+                <TextView android:id="@+id/message" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:accessibilityLiveRegion="polite" android:textColor="#B6BAC0" android:textSize="16sp" />
+                <Button android:id="@+id/connect" style="@style/Wide" android:background="@drawable/primary" android:text="@string/connect" android:textColor="#1B1609" />
+                <Button android:id="@+id/scan" style="@style/Wide" android:background="@drawable/secondary" android:text="@string/scan" android:textColor="#ECEEF0" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="@string/hint" android:textColor="#9A9FA7" android:textSize="14sp" />
+            </LinearLayout>
+        </ScrollView>
+
+        <LinearLayout android:id="@+id/controls" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|center_horizontal" android:gravity="center" android:orientation="horizontal" android:visibility="gone">
+            <LinearLayout style="@style/RoundGroup">
+                <FrameLayout android:layout_width="56dp" android:layout_height="56dp">
+                    <ImageButton android:id="@+id/mic" style="@style/Round" android:contentDescription="@string/mic_on" android:src="@drawable/ic_mic" />
+                    <ImageView android:id="@+id/level" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.55" android:elevation="1dp" android:importantForAccessibility="no" android:src="@drawable/level" />
+                </FrameLayout>
+                <TextView android:id="@+id/mic_text" style="@style/RoundLabel" android:text="@string/mic_on" />
+            </LinearLayout>
+            <LinearLayout style="@style/RoundGroup">
+                <ImageButton android:id="@+id/stop" style="@style/Round" android:background="@drawable/shutter" android:contentDescription="@string/stop" />
+                <TextView style="@style/RoundLabel" android:text="@string/stop" />
+            </LinearLayout>
+            <LinearLayout style="@style/RoundGroup">
+                <ImageButton android:id="@+id/flip" style="@style/Round" android:contentDescription="@string/flip" android:src="@drawable/ic_flip" />
+                <TextView style="@style/RoundLabel" android:text="@string/flip" />
+            </LinearLayout>
+            <LinearLayout style="@style/RoundGroup">
+                <ImageButton android:id="@+id/more" style="@style/Round" android:contentDescription="@string/settings" android:src="@drawable/ic_more" />
+                <TextView style="@style/RoundLabel" android:text="@string/settings" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <ScrollView android:id="@+id/sheet" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_gravity="bottom" android:background="@drawable/panel" android:clickable="true" android:elevation="4dp" android:visibility="gone">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:accessibilityHeading="true" android:fontFamily="sans-serif-medium" android:text="@string/settings" android:textColor="#ECEEF0" android:textSize="19sp" />
+                    <Button android:id="@+id/done" style="@android:style/Widget.Material.Button.Borderless" android:layout_width="wrap_content" android:layout_height="48dp" android:text="@string/done" android:textAllCaps="false" android:textColor="#CFA662" android:textSize="17sp" />
+                </LinearLayout>
+                <TextView style="@style/FieldLabel" android:labelFor="@+id/camera" android:text="@string/camera" />
+                <Spinner android:id="@+id/camera" android:layout_width="match_parent" android:layout_height="48dp" />
+                <TextView style="@style/FieldLabel" android:labelFor="@+id/size" android:text="@string/size" />
+                <Spinner android:id="@+id/size" android:layout_width="match_parent" android:layout_height="48dp" />
+                <TextView style="@style/FieldLabel" android:labelFor="@+id/rate" android:text="@string/rate" />
+                <Spinner android:id="@+id/rate" android:layout_width="match_parent" android:layout_height="48dp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:accessibilityHeading="true" android:fontFamily="sans-serif-medium" android:text="@string/connection" android:textColor="#ECEEF0" android:textSize="16sp" />
+                <TextView android:id="@+id/details" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:lineSpacingExtra="4dp" android:textColor="#C9CCD1" android:textSize="14sp" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</FrameLayout>

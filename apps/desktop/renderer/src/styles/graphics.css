@@ -1,0 +1,10 @@
+@keyframes graphic-in-fade { from { opacity: 0; } }
+@keyframes graphic-out-fade { to { opacity: 0; } }
+@keyframes graphic-in-slide { from { opacity: 0; transform: translateX(-4cqw); } }
+@keyframes graphic-out-slide { to { opacity: 0; transform: translateX(-4cqw); } }
+@keyframes graphic-ticker { to { transform: translateX(-100%); } }
+.graphic-in-fade { animation: graphic-in-fade 400ms ease-out both; }
+.graphic-out-fade { animation: graphic-out-fade 400ms ease-in both; }
+.graphic-in-slide { animation: graphic-in-slide 450ms cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.graphic-out-slide { animation: graphic-out-slide 400ms ease-in both; }
+.graphic-ticker { animation: graphic-ticker linear infinite; }

@@ -1,0 +1,18 @@
+packages:
+  - apps/*
+  - packages/*
+
+# A flat node_modules keeps electron-builder and native-module paths simple on Windows.
+nodeLinker: hoisted
+
+# Only these packages may run install scripts.
+allowBuilds:
+  electron: true
+  better-sqlite3: false # built for Electron by `rebuild:native`, never for system Node
+  esbuild: true
+  koffi: false # its prebuilt Windows binary is a separate package
+  electron-winstaller: false
+
+minimumReleaseAgeExclude:
+  - '@vitejs/plugin-react@6.4.0'
+  - zustand@5.1.1

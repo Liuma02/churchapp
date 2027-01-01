@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Studio Camera</string>
+    <string name="title">Phone camera</string>
+    <string name="scan">Scan code</string>
+    <string name="scan_new">Scan a new code</string>
+    <string name="connect">Start camera</string>
+    <string name="cancel">Cancel</string>
+    <string name="stop">Stop</string>
+    <string name="flip">Flip</string>
+    <string name="settings">Settings</string>
+    <string name="done">Done</string>
+    <string name="mic_on">Mic on</string>
+    <string name="mic_off">Mic off</string>
+    <string name="mic_blocked">No mic</string>
+    <string name="camera">Camera</string>
+    <string name="size">Picture</string>
+    <string name="rate">Pictures a second</string>
+    <string name="connection">Connection</string>
+    <string name="hint">Keep this app open while filming. Plug in the charger for a long service.</string>
+</resources>

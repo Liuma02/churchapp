@@ -1,0 +1,62 @@
+{
+  "cpu": "Intel(R) Core(TM) i3-7020U CPU @ 2.30GHz",
+  "electron": "43.10.1",
+  "importMs": 5020,
+  "openMs": 37,
+  "results": [
+    {
+      "name": "Reference lookup (parse, one verse)",
+      "runs": 3000,
+      "firstMs": 3.884,
+      "medianMs": 0.072,
+      "p95Ms": 0.131,
+      "p99Ms": 0.263,
+      "maxMs": 3.247
+    },
+    {
+      "name": "Chapter lookup",
+      "runs": 3000,
+      "firstMs": 1.128,
+      "medianMs": 0.07,
+      "p95Ms": 0.148,
+      "p99Ms": 0.261,
+      "maxMs": 0.872
+    },
+    {
+      "name": "Phrase search",
+      "runs": 1000,
+      "firstMs": 8.57,
+      "medianMs": 1.922,
+      "p95Ms": 4.251,
+      "p99Ms": 5.979,
+      "maxMs": 7.92
+    },
+    {
+      "name": "Keyword search",
+      "runs": 1000,
+      "firstMs": 2.172,
+      "medianMs": 0.774,
+      "p95Ms": 2.059,
+      "p99Ms": 3.392,
+      "maxMs": 7.04
+    },
+    {
+      "name": "Worst case: keyword \"the\"",
+      "runs": 20,
+      "firstMs": 57.739,
+      "medianMs": 54.88,
+      "p95Ms": 69.822,
+      "p99Ms": 69.822,
+      "maxMs": 69.822
+    },
+    {
+      "name": "Suggestions while typing",
+      "runs": 500,
+      "firstMs": 4.007,
+      "medianMs": 0.912,
+      "p95Ms": 2.298,
+      "p99Ms": 3.294,
+      "maxMs": 4.469
+    }
+  ]
+}
