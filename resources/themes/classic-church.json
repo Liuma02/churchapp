@@ -1,0 +1,19 @@
+{
+  "id": "classic-church",
+  "name": "Classic Church",
+  "description": "Centred serif on deep burgundy with a fine gold rule.",
+  "fontFamily": "Source Serif 4",
+  "fontSize": 7,
+  "fontWeight": 500,
+  "textColour": "#f6efe2",
+  "backgroundColour": "#3a0f18",
+  "backgroundColourEnd": "#19060b",
+  "accentColour": "#d1a954",
+  "textAlign": "center",
+  "verticalAlign": "middle",
+  "lineHeight": 1.38,
+  "safeMargins": { "top": 9, "right": 10, "bottom": 9, "left": 10 },
+  "verseNumberStyle": "superscript",
+  "referencePosition": "below",
+  "decoration": "rule"
+}

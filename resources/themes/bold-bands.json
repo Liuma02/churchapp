@@ -1,0 +1,26 @@
+{
+  "id": "bold-bands",
+  "name": "Bold Bands",
+  "description": "Large capitals on teal with diagonal bands.",
+  "fontFamily": "Archivo",
+  "fontSize": 6.6,
+  "fontWeight": 700,
+  "textColour": "#ffffff",
+  "backgroundColour": "#0d4a4f",
+  "backgroundColourEnd": "#083338",
+  "accentColour": "#7fd6c4",
+  "textAlign": "left",
+  "verticalAlign": "middle",
+  "lineHeight": 1.24,
+  "safeMargins": {
+    "top": 9,
+    "right": 10,
+    "bottom": 9,
+    "left": 10
+  },
+  "verseNumberStyle": "inline",
+  "referencePosition": "below",
+  "decoration": "none",
+  "design": "bands",
+  "textCase": "upper"
+}

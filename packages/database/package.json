@@ -1,0 +1,8 @@
+{
+  "name": "@studio/database",
+  "version": "0.3.6",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@studio/scripture-engine": "workspace:*", "@studio/shared": "workspace:*", "zod": "4.6.7" },
+  "exports": { ".": "./src/index.ts" }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "minimal-presentation",
+  "name": "Minimal Presentation",
+  "description": "Plain dark text on warm white, for bright rooms.",
+  "fontFamily": "Inter",
+  "fontSize": 6.2,
+  "fontWeight": 450,
+  "textColour": "#1b1c1e",
+  "backgroundColour": "#f7f6f3",
+  "backgroundColourEnd": null,
+  "accentColour": "#6b6f76",
+  "textAlign": "left",
+  "verticalAlign": "middle",
+  "lineHeight": 1.42,
+  "safeMargins": { "top": 10, "right": 14, "bottom": 10, "left": 14 },
+  "verseNumberStyle": "hidden",
+  "referencePosition": "below",
+  "decoration": "none"
+}

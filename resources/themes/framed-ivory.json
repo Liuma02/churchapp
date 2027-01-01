@@ -1,0 +1,25 @@
+{
+  "id": "framed-ivory",
+  "name": "Framed Ivory",
+  "description": "Dark green serif on ivory inside a fine double frame.",
+  "fontFamily": "Source Serif 4",
+  "fontSize": 6.6,
+  "fontWeight": 500,
+  "textColour": "#1d3327",
+  "backgroundColour": "#f5efdf",
+  "backgroundColourEnd": null,
+  "accentColour": "#8a6b2c",
+  "textAlign": "center",
+  "verticalAlign": "middle",
+  "lineHeight": 1.38,
+  "safeMargins": {
+    "top": 13,
+    "right": 14,
+    "bottom": 13,
+    "left": 14
+  },
+  "verseNumberStyle": "superscript",
+  "referencePosition": "below",
+  "decoration": "rule",
+  "design": "frame"
+}

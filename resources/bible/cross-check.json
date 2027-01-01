@@ -1,0 +1,314 @@
+[
+  {
+    "source": "eBible.org eng-kjv2006 verse-per-line export",
+    "compared": 31102,
+    "differences": 0
+  },
+  {
+    "source": "github.com/aruljohn/Bible-kjv",
+    "compared": 31102,
+    "numberingMismatches": [],
+    "wordingDifferences": [
+      {
+        "reference": "Genesis 10:7",
+        "bundled": "And the sons of Cush; Seba, and Havilah, and Sabtah, and Raamah, and Sabtecha: and the sons of Raamah; Sheba, and Dedan.",
+        "other": "And the sons of Cush; Seba, and Havilah, and Sabtah, and Raamah, and Sabtechah: and the sons of Raamah; Sheba, and Dedan."
+      },
+      {
+        "reference": "Genesis 11:3",
+        "bundled": "And they said one to another, Go to, let us make brick, and burn them throughly. And they had brick for stone, and slime had they for morter.",
+        "other": "And they said one to another, Go to, let us make brick, and burn them thoroughly. And they had brick for stone, and slime had they for morter."
+      },
+      {
+        "reference": "Genesis 30:37",
+        "bundled": "And Jacob took him rods of green poplar, and of the hazel and chesnut tree; and pilled white strakes in them, and made the white appear which was in the rods.",
+        "other": "And Jacob took him rods of green poplar, and of the hazel and chestnut tree; and pilled white strakes in them, and made the white appear which was in the rods."
+      },
+      {
+        "reference": "Genesis 46:12",
+        "bundled": "And the sons of Judah; Er, and Onan, and Shelah, and Pharez, and Zerah: but Er and Onan died in the land of Canaan. And the sons of Pharez were Hezron and Hamul.",
+        "other": "And the sons of Judah; Er, and Onan, and Shelah, and Pharez, and Zarah: but Er and Onan died in the land of Canaan. And the sons of Pharez were Hezron and Hamul."
+      },
+      {
+        "reference": "Leviticus 19:15",
+        "bundled": "Ye shall do no unrighteousness in judgment: thou shalt not respect the person of the poor, nor honour the person of the mighty: but in righteousness shalt thou judge thy neighbour.",
+        "other": "Ye shall do no unrighteousness in judgment: thou shalt not respect the person of the poor, nor honor the person of the mighty: but in righteousness shalt thou judge thy neighbour."
+      },
+      {
+        "reference": "Joshua 4:5",
+        "bundled": "And Joshua said unto them, Pass over before the ark of the LORD your God into the midst of Jordan, and take ye up every man of you a stone upon his shoulder, according unto the number of the tribes of the children of Israel:",
+        "other": "And Joshua said unto them, Pass over before the ark of the LORD your God into the midst of Jordan, and take you up every man of you a stone upon his shoulder, according unto the number of the tribes of the children of Israel:"
+      },
+      {
+        "reference": "Joshua 10:1",
+        "bundled": "Now it came to pass, when Adoni-zedek king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them;",
+        "other": "Now it came to pass, when Adonizedec king of Jerusalem had heard how Joshua had taken Ai, and had utterly destroyed it; as he had done to Jericho and her king, so he had done to Ai and her king; and how the inhabitants of Gibeon had made peace with Israel, and were among them;"
+      },
+      {
+        "reference": "Joshua 10:3",
+        "bundled": "Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,",
+        "other": "Wherefore Adonizedec king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,"
+      },
+      {
+        "reference": "Joshua 13:18",
+        "bundled": "And Jahazah, and Kedemoth, and Mephaath,",
+        "other": "And Jahaza, and Kedemoth, and Mephaath,"
+      },
+      {
+        "reference": "Joshua 19:2",
+        "bundled": "And they had in their inheritance Beer-sheba, or Sheba, and Moladah,",
+        "other": "And they had in their inheritance Beersheba, and Sheba, and Moladah,"
+      },
+      {
+        "reference": "Joshua 19:19",
+        "bundled": "And Hapharaim, and Shion, and Anaharath,",
+        "other": "And Haphraim, and Shihon, and Anaharath,"
+      },
+      {
+        "reference": "Judges 13:19",
+        "bundled": "So Manoah took a kid with a meat offering, and offered it upon a rock unto the LORD: and the angel did wondrously; and Manoah and his wife looked on.",
+        "other": "So Manoah took a kid with a meat offering, and offered it upon a rock unto the LORD: and the angel did wonderously; and Manoah and his wife looked on."
+      },
+      {
+        "reference": "1 Samuel 17:48",
+        "bundled": "And it came to pass, when the Philistine arose, and came and drew nigh to meet David, that David hasted, and ran toward the army to meet the Philistine.",
+        "other": "And it came to pass, when the Philistine arose, and came, and drew nigh to meet David, that David hastened, and ran toward the army to meet the Philistine."
+      },
+      {
+        "reference": "1 Samuel 31:2",
+        "bundled": "And the Philistines followed hard upon Saul and upon his sons; and the Philistines slew Jonathan, and Abinadab, and Malchi-shua, Saul’s sons.",
+        "other": "And the Philistines followed hard upon Saul and upon his sons; and the Philistines slew Jonathan, and Abinadab, and Melchishua, Saul’s sons."
+      },
+      {
+        "reference": "2 Samuel 5:14",
+        "bundled": "And these be the names of those that were born unto him in Jerusalem; Shammua, and Shobab, and Nathan, and Solomon,",
+        "other": "And these be the names of those that were born unto him in Jerusalem; Shammuah, and Shobab, and Nathan, and Solomon,"
+      },
+      {
+        "reference": "2 Samuel 21:21",
+        "bundled": "And when he defied Israel, Jonathan the son of Shimea the brother of David slew him.",
+        "other": "And when he defied Israel, Jonathan the son of Shimeah the brother of David slew him."
+      },
+      {
+        "reference": "2 Samuel 23:37",
+        "bundled": "Zelek the Ammonite, Naharai the Beerothite, armourbearer to Joab the son of Zeruiah,",
+        "other": "Zelek the Ammonite, Nahari the Beerothite, armourbearer to Joab the son of Zeruiah,"
+      },
+      {
+        "reference": "1 Kings 6:15",
+        "bundled": "And he built the walls of the house within with boards of cedar, both the floor of the house, and the walls of the cieling: and he covered them on the inside with wood, and covered the floor of the house with planks of fir.",
+        "other": "And he built the walls of the house within with boards of cedar, both the floor of the house, and the walls of the ceiling: and he covered them on the inside with wood, and covered the floor of the house with planks of fir."
+      },
+      {
+        "reference": "1 Chronicles 1:38",
+        "bundled": "And the sons of Seir; Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezer, and Dishan.",
+        "other": "And the sons of Seir; Lotan, and Shobal, and Zibeon, and Anah, and Dishon, and Ezar, and Dishan."
+      },
+      {
+        "reference": "1 Chronicles 2:4",
+        "bundled": "And Tamar his daughter in law bare him Pharez and Zerah. All the sons of Judah were five.",
+        "other": "And Tamar his daughter in law bore him Pharez and Zerah. All the sons of Judah were five."
+      },
+      {
+        "reference": "1 Chronicles 2:47",
+        "bundled": "And the sons of Jahdai; Regem, and Jotham, and Geshan, and Pelet, and Ephah, and Shaaph.",
+        "other": "And the sons of Jahdai; Regem, and Jotham, and Gesham, and Pelet, and Ephah, and Shaaph."
+      },
+      {
+        "reference": "1 Chronicles 2:49",
+        "bundled": "She bare also Shaaph the father of Madmannah, Sheva the father of Machbenah, and the father of Gibea: and the daughter of Caleb was Achsah.",
+        "other": "She bare also Shaaph the father of Madmannah, Sheva the father of Machbenah, and the father of Gibea: and the daughter of Caleb was Achsa."
+      },
+      {
+        "reference": "1 Chronicles 5:11",
+        "bundled": "And the children of Gad dwelt over against them, in the land of Bashan unto Salchah:",
+        "other": "And the children of Gad dwelt over against them, in the land of Bashan unto Salcah:"
+      },
+      {
+        "reference": "1 Chronicles 7:1",
+        "bundled": "Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimron, four.",
+        "other": "Now the sons of Issachar were, Tola, and Puah, Jashub, and Shimrom, four."
+      },
+      {
+        "reference": "1 Chronicles 7:19",
+        "bundled": "And the sons of Shemida were, Ahian, and Shechem, and Likhi, and Aniam.",
+        "other": "And the sons of Shemidah were, Ahian, and Shechem, and Likhi, and Aniam."
+      },
+      {
+        "reference": "1 Chronicles 7:27",
+        "bundled": "Non his son, Jehoshua his son.",
+        "other": "Non his son, Jehoshuah his son,"
+      },
+      {
+        "reference": "1 Chronicles 23:20",
+        "bundled": "Of the sons of Uzziel; Michah the first, and Jesiah the second.",
+        "other": "Of the sons of Uzziel; Micah the first, and Jesiah the second."
+      },
+      {
+        "reference": "1 Chronicles 24:11",
+        "bundled": "The ninth to Jeshua, the tenth to Shecaniah,",
+        "other": "The ninth to Jeshuah, the tenth to Shecaniah,"
+      },
+      {
+        "reference": "2 Chronicles 20:36",
+        "bundled": "And he joined himself with him to make ships to go to Tarshish: and they made the ships in Ezion-geber.",
+        "other": "And he joined himself with him to make ships to go to Tarshish: and they made the ships in Eziongaber."
+      },
+      {
+        "reference": "2 Chronicles 33:19",
+        "bundled": "His prayer also, and how God was intreated of him, and all his sin, and his trespass, and the places wherein he built high places, and set up groves and graven images, before he was humbled: behold, they are written among the sayings of the seers.",
+        "other": "His prayer also, and how God was intreated of him, and all his sins, and his trespass, and the places wherein he built high places, and set up groves and graven images, before he was humbled: behold, they are written among the sayings of the seers."
+      },
+      {
+        "reference": "2 Chronicles 35:20",
+        "bundled": "After all this, when Josiah had prepared the temple, Necho king of Egypt came up to fight against Carchemish by Euphrates: and Josiah went out against him.",
+        "other": "After all this, when Josiah had prepared the temple, Necho king of Egypt came up to fight against Charchemish by Euphrates: and Josiah went out against him."
+      },
+      {
+        "reference": "Ezra 2:2",
+        "bundled": "Which came with Zerubbabel: Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, Baanah. The number of the men of the people of Israel:",
+        "other": "Which came with Zerubbabel: Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mizpar, Bigvai, Rehum, Baanah. The number of the men of the people of Israel:"
+      },
+      {
+        "reference": "Ezra 4:10",
+        "bundled": "And the rest of the nations whom the great and noble Asnappar brought over, and set in the cities of Samaria, and the rest that are on this side the river, and at such a time.",
+        "other": "And the rest of the nations whom the great and noble Asnapper brought over, and set in the cities of Samaria, and the rest that are on this side the river, and at such a time."
+      },
+      {
+        "reference": "Nehemiah 7:30",
+        "bundled": "The men of Ramah and Geba, six hundred twenty and one.",
+        "other": "The men of Ramah and Gaba, six hundred twenty and one."
+      },
+      {
+        "reference": "Job 30:6",
+        "bundled": "To dwell in the clifts of the valleys, in caves of the earth, and in the rocks.",
+        "other": "To dwell in the cliffs of the valleys, in caves of the earth, and in the rocks."
+      },
+      {
+        "reference": "Psalms 50:17",
+        "bundled": "Seeing thou hatest instruction, and castest my words behind thee.",
+        "other": "Seeing thou hatest instruction, and casteth my words behind thee."
+      },
+      {
+        "reference": "Psalms 71:18",
+        "bundled": "Now also when I am old and grayheaded, O God, forsake me not; until I have shewed thy strength unto this generation, and thy power to every one that is to come.",
+        "other": "Now also when I am old and greyheaded, O God, forsake me not; until I have shewed thy strength unto this generation, and thy power to every one that is to come."
+      },
+      {
+        "reference": "Psalms 148:8",
+        "bundled": "Fire, and hail; snow, and vapour; stormy wind fulfilling his word:",
+        "other": "Fire, and hail; snow, and vapours; stormy wind fulfilling his word:"
+      },
+      {
+        "reference": "Proverbs 20:29",
+        "bundled": "The glory of young men is their strength: and the beauty of old men is the gray head.",
+        "other": "The glory of young men is their strength: and the beauty of old men is the grey head."
+      },
+      {
+        "reference": "Ecclesiastes 8:17",
+        "bundled": "Then I beheld all the work of God, that a man cannot find out the work that is done under the sun: because though a man labour to seek it out, yet he shall not find it; yea further; though a wise man think to know it, yet shall he not be able to find it.",
+        "other": "Then I beheld all the work of God, that a man cannot find out the work that is done under the sun: because though a man labour to seek it out, yet he shall not find it; yea farther; though a wise man think to know it, yet shall he not be able to find it."
+      },
+      {
+        "reference": "Isaiah 59:17",
+        "bundled": "For he put on righteousness as a breastplate, and an helmet of salvation upon his head; and he put on the garments of vengeance for clothing, and was clad with zeal as a cloke.",
+        "other": "For he put on righteousness as a breastplate, and an helmet of salvation upon his head; and he put on the garments of vengeance for clothing, and was clad with zeal as a cloak."
+      },
+      {
+        "reference": "Jeremiah 34:16",
+        "bundled": "But ye turned and polluted my name, and caused every man his servant, and every man his handmaid, whom ye had set at liberty at their pleasure, to return, and brought them into subjection, to be unto you for servants and for handmaids.",
+        "other": "But ye turned and polluted my name, and caused every man his servant, and every man his handmaid, whom he had set at liberty at their pleasure, to return, and brought them into subjection, to be unto you for servants and for handmaids."
+      },
+      {
+        "reference": "Ezekiel 31:8",
+        "bundled": "The cedars in the garden of God could not hide him: the fir trees were not like his boughs, and the chesnut trees were not like his branches; nor any tree in the garden of God was like unto him in his beauty.",
+        "other": "The cedars in the garden of God could not hide him: the fir trees were not like his boughs, and the chestnut trees were not like his branches; nor any tree in the garden of God was like unto him in his beauty."
+      },
+      {
+        "reference": "Joel 2:24",
+        "bundled": "And the floors shall be full of wheat, and the fats shall overflow with wine and oil.",
+        "other": "And the floors shall be full of wheat, and the vats shall overflow with wine and oil."
+      },
+      {
+        "reference": "Amos 2:2",
+        "bundled": "But I will send a fire upon Moab, and it shall devour the palaces of Kerioth: and Moab shall die with tumult, with shouting, and with the sound of the trumpet:",
+        "other": "But I will send a fire upon Moab, and it shall devour the palaces of Kirioth: and Moab shall die with tumult, with shouting, and with the sound of the trumpet:"
+      },
+      {
+        "reference": "Nahum 3:16",
+        "bundled": "Thou hast multiplied thy merchants above the stars of heaven: the cankerworm spoileth, and flieth away.",
+        "other": "Thou hast multiplied thy merchants above the stars of heaven: the cankerworm spoileth, and fleeth away."
+      },
+      {
+        "reference": "Matthew 5:40",
+        "bundled": "And if any man will sue thee at the law, and take away thy coat, let him have thy cloke also.",
+        "other": "And if any man will sue thee at the law, and take away thy coat, let him have thy cloak also."
+      },
+      {
+        "reference": "Matthew 26:39",
+        "bundled": "And he went a little further, and fell on his face, and prayed, saying, O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt.",
+        "other": "And he went a little farther, and fell on his face, and prayed, saying, O my Father, if it be possible, let this cup pass from me: nevertheless not as I will, but as thou wilt."
+      },
+      {
+        "reference": "Mark 1:19",
+        "bundled": "And when he had gone a little further thence, he saw James the son of Zebedee, and John his brother, who also were in the ship mending their nets.",
+        "other": "And when he had gone a little farther thence, he saw James the son of Zebedee, and John his brother, who also were in the ship mending their nets."
+      },
+      {
+        "reference": "Luke 6:29",
+        "bundled": "And unto him that smiteth thee on the one cheek offer also the other; and him that taketh away thy cloke forbid not to take thy coat also.",
+        "other": "And unto him that smiteth thee on the one cheek offer also the other; and him that taketh away thy cloak forbid not to take thy coat also."
+      },
+      {
+        "reference": "John 15:22",
+        "bundled": "If I had not come and spoken unto them, they had not had sin: but now they have no cloke for their sin.",
+        "other": "If I had not come and spoken unto them, they had not had sin: but now they have no cloak for their sin."
+      },
+      {
+        "reference": "Romans 4:19",
+        "bundled": "And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sara’s womb:",
+        "other": "And being not weak in faith, he considered not his own body now dead, when he was about an hundred years old, neither yet the deadness of Sarah’s womb:"
+      },
+      {
+        "reference": "Romans 9:9",
+        "bundled": "For this is the word of promise, At this time will I come, and Sara shall have a son.",
+        "other": "For this is the word of promise, At this time will I come, and Sarah shall have a son."
+      },
+      {
+        "reference": "1 Corinthians 4:15",
+        "bundled": "For though ye have ten thousand instructers in Christ, yet have ye not many fathers: for in Christ Jesus I have begotten you through the gospel.",
+        "other": "For though ye have ten thousand instructors in Christ, yet have ye not many fathers: for in Christ Jesus I have begotten you through the gospel."
+      },
+      {
+        "reference": "1 John 2:23",
+        "bundled": "Whosoever denieth the Son, the same hath not the Father: but he that acknowledgeth the Son hath the Father also.",
+        "other": "Whosoever denieth the Son, the same hath not the Father: he that acknowledgeth the Son hath the Father also."
+      },
+      {
+        "reference": "Revelation 2:6",
+        "bundled": "But this thou hast, that thou hatest the deeds of the Nicolaitans, which I also hate.",
+        "other": "But this thou hast, that thou hatest the deeds of the Nicolaitanes, which I also hate."
+      },
+      {
+        "reference": "Revelation 2:15",
+        "bundled": "So hast thou also them that hold the doctrine of the Nicolaitans, which thing I hate.",
+        "other": "So hast thou also them that hold the doctrine of the Nicolaitanes, which thing I hate."
+      },
+      {
+        "reference": "Revelation 7:6",
+        "bundled": "Of the tribe of Aser were sealed twelve thousand. Of the tribe of Nepthalim were sealed twelve thousand. Of the tribe of Manasses were sealed twelve thousand.",
+        "other": "Of the tribe of Aser were sealed twelve thousand. Of the tribe of Nephthalim were sealed twelve thousand. Of the tribe of Manasses were sealed twelve thousand."
+      },
+      {
+        "reference": "Revelation 21:20",
+        "bundled": "The fifth, sardonyx; the sixth, sardius; the seventh, chrysolite; the eighth, beryl; the ninth, a topaz; the tenth, a chrysoprasus; the eleventh, a jacinth; the twelfth, an amethyst.",
+        "other": "The fifth, sardonyx; the sixth, sardius; the seventh, chrysolyte; the eighth, beryl; the ninth, a topaz; the tenth, a chrysoprasus; the eleventh, a jacinth; the twelfth, an amethyst."
+      }
+    ]
+  },
+  {
+    "source": "eBible.org eng-kjv verse-per-line export, Apocrypha",
+    "compared": 5720,
+    "differences": 0
+  }
+]

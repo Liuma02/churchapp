@@ -1,0 +1,6 @@
+efficientdet_lite0.tflite (EfficientDet-Lite0, int8) recognises people in a picture.
+Published by Google for MediaPipe. Downloaded on 24 December 2026 from
+https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/int8/latest/efficientdet_lite0.tflite
+SHA-256 0720bf247bd76e6594ea28fa9c6f7c5242be774818997dbbeffc4da460c723bb
+
+vision_wasm_module_internal.wasm comes from the npm package @mediapipe/tasks-vision 1.5.0, under the Apache License 2.0 (LICENSE).

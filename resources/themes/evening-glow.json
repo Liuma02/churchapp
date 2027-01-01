@@ -1,0 +1,26 @@
+{
+  "id": "evening-glow",
+  "name": "Evening Glow",
+  "description": "White serif on deep blue with warm light rising from below.",
+  "fontFamily": "Source Serif 4",
+  "fontSize": 7.4,
+  "fontWeight": 500,
+  "textColour": "#fbf7ef",
+  "backgroundColour": "#101c33",
+  "backgroundColourEnd": "#070d1a",
+  "accentColour": "#e8a54b",
+  "textAlign": "center",
+  "verticalAlign": "middle",
+  "lineHeight": 1.38,
+  "safeMargins": {
+    "top": 9,
+    "right": 10,
+    "bottom": 9,
+    "left": 10
+  },
+  "verseNumberStyle": "superscript",
+  "referencePosition": "below",
+  "decoration": "none",
+  "design": "glow",
+  "textShadow": "soft"
+}

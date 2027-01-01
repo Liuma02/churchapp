@@ -1,0 +1,19 @@
+{
+  "id": "modern-broadcast",
+  "name": "Modern Broadcast",
+  "description": "Left-aligned grotesque on slate with a strong side bar.",
+  "fontFamily": "Archivo",
+  "fontSize": 6.6,
+  "fontWeight": 600,
+  "textColour": "#ffffff",
+  "backgroundColour": "#14222e",
+  "backgroundColourEnd": "#0a1118",
+  "accentColour": "#f2b134",
+  "textAlign": "left",
+  "verticalAlign": "middle",
+  "lineHeight": 1.28,
+  "safeMargins": { "top": 9, "right": 10, "bottom": 9, "left": 8 },
+  "verseNumberStyle": "inline",
+  "referencePosition": "above",
+  "decoration": "bar"
+}

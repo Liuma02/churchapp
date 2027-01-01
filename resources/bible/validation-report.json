@@ -1,0 +1,22 @@
+{
+  "file": "resources/bible/kjv.json",
+  "sha256": "5ba01da6dec7bec53c7496328bba285bf6fcaaea23f9ca82ec9738cfcd97097a",
+  "translation": {
+    "code": "KJV",
+    "name": "King James Version",
+    "language": "en",
+    "source": "eBible.org eng-kjv2006 (USFM), courtesy of the CrossWire Bible Society and eBible.org — https://ebible.org/find/details.php?id=eng-kjv2006; Apocrypha from eng-kjv, https://ebible.org/find/details.php?id=eng-kjv",
+    "licence": "Public Domain. In the United Kingdom, printing is subject to Crown letters patent.",
+    "version": "1769 standardised text with the Apocrypha, eBible.org sources dated 2026-11-15"
+  },
+  "headings": 116,
+  "validation": {
+    "valid": true,
+    "translation": "KJV",
+    "books": 80,
+    "chapters": 1362,
+    "verses": 36822,
+    "errors": [],
+    "errorCount": 0
+  }
+}

@@ -1,0 +1,13 @@
+King James Version (standardised text of 1769), 66 books and the Apocrypha
+
+Source:   eBible.org, courtesy of the CrossWire Bible Society and eBible.org.
+          66 books:   eng-kjv2006, https://ebible.org/find/details.php?id=eng-kjv2006
+          Apocrypha:  eng-kjv, https://ebible.org/find/details.php?id=eng-kjv
+Licence:  Public Domain.
+Note:     In the United Kingdom, printing this translation or importing printed copies is subject to
+          Crown letters patent. The notice published with the source says this has no effect elsewhere.
+
+Changes made for Production Studio: Strong's numbers, footnotes, paragraph marks and the marking of
+supplied words were removed. Psalm headings are stored separately from verse 1. The two prologues of
+Ecclesiasticus and the section headings in the Apocrypha have no verse numbers and are left out. No wording
+was changed.
